@@ -38,7 +38,7 @@ def main():
                             print("\nYou're a lite weight, this should go quickly\n")
                         elif 10 <= bottles < 50:
                             print("\nYou've played this game before, this should be fun\n")
-                        elif bottles > 50:
+                        elif bottles > 49:
                             print("\nYou're a party animal, I'll try to keep up!\n")
                         else:
                             print("\nYou didn't enter a valid number of bottles. Enter the number of bottles (Ex: 1, 10, 25, 50, 75, 99, 100)\n")
